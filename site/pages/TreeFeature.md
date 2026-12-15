@@ -58,7 +58,7 @@ Begin in air
     "distribution": {
       "iterations": 64,
       "x": {
-        "distribution": "triangle",
+        "distribution": "triangle", // "fixed_grid" "uniform"
         "extent": [ -7, 7 ]
       },
       "y": {
@@ -104,3 +104,11 @@ By wiki
     }
 }
 ```
+#### Distrubtion 
+- Uniform
+- Gaussian
+- Inverse Gaussian
+- Fixed grid
+- Jittered grid
+
+
