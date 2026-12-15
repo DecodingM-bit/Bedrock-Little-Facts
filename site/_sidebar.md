@@ -1,4 +1,4 @@
-- [Home](/)
+- [Home](pages/HOME.md)
 
 **Wiki pages**
 
