@@ -1,5 +1,3 @@
 - [Home](pages/HOME.md)
-
-**Wiki pages**
-
-- [Page template](pages/TEMPLATE.md)
+- [Wiki pages](pages/HOME.md)
+  - [Page template](pages/TEMPLATE.md)

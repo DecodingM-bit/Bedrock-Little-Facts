@@ -5,10 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="A community-maintained wiki for Minecraft Bedrock information.">
   <title>Bedrock Little Facts</title>
+  <script>
+    const wikiThemes = ['light', 'grey', 'dark'];
+    const savedWikiTheme = window.localStorage.getItem('wiki-theme');
+    document.documentElement.dataset.wikiTheme = wikiThemes.includes(savedWikiTheme) ? savedWikiTheme : 'light';
+  </script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/themes/vue.css">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+  <div class="wiki-controls" aria-label="Wiki controls">
+    <button id="wiki-menu-toggle" type="button" aria-controls="app" aria-expanded="true">Menu</button>
+    <label for="wiki-theme-select">Theme
+      <select id="wiki-theme-select">
+        <option value="light">Light</option>
+        <option value="grey">Grey</option>
+        <option value="dark">Dark grey</option>
+      </select>
+    </label>
+  </div>
   <div id="app">Loading wiki...</div>
   <script>
     window.$docsify = {
@@ -27,5 +42,6 @@
   </script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/docsify.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/plugins/search.min.js"></script>
+  <script src="assets/wiki-ui.js"></script>
 </body>
 </html>
