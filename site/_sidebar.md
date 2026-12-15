@@ -1,6 +1,5 @@
 - [Home](pages/HOME.md)
-<details>
-<summary>- [Wiki pages](pages/HOME.md)</summary>
+- [Wiki pages](pages/HOME.md)
   - [Page template](pages/TEMPLATE.md)
-  - [Feature (Trees)](pages/Feature Tree.md
-</details>
+  - [Feature (Trees)](pages/Feature Tree.md)
+
