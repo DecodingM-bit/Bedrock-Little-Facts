@@ -1,0 +1,63 @@
+:root {
+  --theme-color: #39834a;
+  --base-font-size: 16px;
+  --base-line-height: 1.7;
+}
+
+body {
+  color: #202b25;
+  background: #fff;
+}
+
+.sidebar {
+  background: #f7f9f7;
+  border-right: 1px solid #e3e9e4;
+}
+
+.sidebar > h1 {
+  color: #28683a;
+  font-weight: 700;
+}
+
+.sidebar-nav > ul > li > a {
+  font-weight: 600;
+}
+
+.sidebar-nav a {
+  color: #39483e;
+}
+
+.sidebar-nav a:hover,
+.sidebar-nav li.active > a {
+  color: #28683a;
+}
+
+.markdown-section {
+  max-width: 860px;
+  padding-top: 2rem;
+}
+
+.markdown-section h1 {
+  padding-bottom: 0.6rem;
+  border-bottom: 1px solid #e3e9e4;
+}
+
+.markdown-section h2 {
+  margin-top: 2rem;
+}
+
+.markdown-section blockquote {
+  border-left-color: #39834a;
+  background: #f4f8f4;
+  padding: 0.7rem 1rem;
+}
+
+.search input {
+  border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+  .markdown-section {
+    padding-top: 1rem;
+  }
+}

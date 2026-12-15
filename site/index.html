@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A community-maintained wiki for Minecraft Bedrock information.">
+  <title>Bedrock Little Facts</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/themes/vue.css">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <div id="app">Loading wiki...</div>
+  <script>
+    window.$docsify = {
+      name: 'Bedrock Little Facts',
+      repo: 'DecodingM-bit/Bedrock-Little-Facts',
+      loadSidebar: true,
+      homepage: 'README.md',
+      subMaxLevel: 2,
+      auto2top: true,
+      search: {
+        placeholder: 'Search the wiki',
+        noData: 'No matching pages',
+        depth: 3
+      }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/docsify.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/plugins/search.min.js"></script>
+</body>
+</html>
