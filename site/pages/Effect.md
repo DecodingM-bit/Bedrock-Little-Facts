@@ -23,32 +23,43 @@
 | waving                                  |  44   | N/A  | N/A  |
 | ozoing                                   |  45   | N/A  | N/A  |
 | infeasting                              | 46    | N/A  | N/A  |
+| Freezing                               |  47    | 48    | N/A  | 
 
+## [Arrow Effect](https://minecraft.wiki/w/Potion#Metadata)
 
-| Id | Enchantments | Max Level | 
-|--- |---|---|
-
-| (id) Armor (max.Lv.) 
-
-|0 Protection IV
-|1 Fire Protection IV
-|2 Feather Falling IV
-|3 Blast Protection IV
-|4 Projectile Protection IV
-|5 Thorns III
-|6 Respiration III
-|7 Depth Strider III
-|8 Aqua Affinity I
-|25 Frost Walker II
-|36 Soul Speed III
-|37 Swift Sneak III
-|27 Curse of Binding I
-|26 Mending I
-|17 Unbreaking III
-|28 Curse of Vanishing I
+| Arrow | Regular | Extended | Enhanced (Level II) |
+|:---|:---:|:---:|:---:|
+| <img width="16" height="16" alt="Arrow" src="https://minecraft.wiki/images/ItemSprite_arrow.png?a9b69" /> Arrow | 0 | N/A | N/A |
+| <img width="16" height="16" alt="Arrow of Splashing" src="https://minecraft.wiki/images/ItemSprite_tipped-arrow-be.png?d5cd9" /> Arrow of Splashing | 1 | N/A | N/A |
+| <img width="16" height="16" alt="Tipped Arrow Mundane" src="https://minecraft.wiki/images/ItemSprite_tipped-arrow-be.png?d5cd9" /> Tipped Arrow (Mundane) | 2 | 3 | N/A |
+| <img width="16" height="16" alt="Tipped Arrow Thick" src="https://minecraft.wiki/images/ItemSprite_tipped-arrow-be.png?d5cd9" /> Tipped Arrow (Thick) | 4 | N/A | N/A |
+| <img width="16" height="16" alt="Tipped Arrow Awkward" src="https://minecraft.wiki/images/ItemSprite_tipped-arrow-be.png?d5cd9" /> Tipped Arrow (Awkward) | 5 | N/A | N/A |
+| <img width="16" height="16" alt="Arrow of Night Vision" src="https://minecraft.wiki/images/ItemSprite_arrow-of-night-vision.png?026ab" /> Arrow of Night Vision | 6 | 7 | N/A |
+| <img width="16" height="16" alt="Arrow of Invisibility" src="https://minecraft.wiki/images/ItemSprite_arrow-of-invisibility.png?6f525" /> Arrow of Invisibility | 8 | 9 | N/A |
+| <img width="16" height="16" alt="Arrow of Leaping" src="https://minecraft.wiki/images/ItemSprite_arrow-of-leaping.png?7baa4" /> Arrow of Leaping | 10 | 11 | 12 |
+| <img width="16" height="16" alt="Arrow of Fire Resistance" src="https://minecraft.wiki/images/ItemSprite_arrow-of-fire-resistance.png?9ab9e" /> Arrow of Fire Resistance | 13 | 14 | N/A |
+| <img width="16" height="16" alt="Arrow of Swiftness" src="https://minecraft.wiki/images/ItemSprite_arrow-of-swiftness.png?f05aa" /> Arrow of Swiftness | 15 | 16 | 17 |
+| <img width="16" height="16" alt="Arrow of Slowness" src="https://minecraft.wiki/images/ItemSprite_arrow-of-slowness.png?3ce46" /> Arrow of Slowness | 18 | 19 | 43 |
+| <img width="16" height="16" alt="Arrow of Water Breathing" src="https://minecraft.wiki/images/ItemSprite_arrow-of-water-breathing.png?14627" /> Arrow of Water Breathing | 20 | 21 | N/A |
+| <img width="16" height="16" alt="Arrow of Healing" src="https://minecraft.wiki/images/ItemSprite_arrow-of-healing.png?c9808" /> Arrow of Healing | 22 | N/A | 23 |
+| <img width="16" height="16" alt="Arrow of Harming" src="https://minecraft.wiki/images/ItemSprite_arrow-of-harming.png?278cd" /> Arrow of Harming | 24 | N/A | 25 |
+| <img width="16" height="16" alt="Arrow of Poison" src="https://minecraft.wiki/images/ItemSprite_arrow-of-poison.png?8c681" /> Arrow of Poison | 26 | 27 | 28 |
+| <img width="16" height="16" alt="Arrow of Regeneration" src="https://minecraft.wiki/images/ItemSprite_arrow-of-regeneration.png?81431" /> Arrow of Regeneration | 29 | 30 | 31 |
+| <img width="16" height="16" alt="Arrow of Strength" src="https://minecraft.wiki/images/ItemSprite_arrow-of-strength.png?177d0" /> Arrow of Strength | 32 | 33 | 34 |
+| <img width="16" height="16" alt="Arrow of Weakness" src="https://minecraft.wiki/images/ItemSprite_arrow-of-weakness.png?62cdb" /> Arrow of Weakness | 35 | 36 | N/A |
+| <img width="16" height="16" alt="Arrow of Decay" src="https://minecraft.wiki/images/ItemSprite_arrow-of-decay.png?a7f89" /> Arrow of Decay | 37 | N/A | N/A |
+| <img width="16" height="16" alt="Arrow of the Turtle Master" src="https://minecraft.wiki/images/ItemSprite_arrow-of-the-turtle-master.png?e4f38" /> Arrow of the Turtle Master | 38 | 39 | 40 |
+| <img width="16" height="16" alt="Arrow of Slow Falling" src="https://minecraft.wiki/images/ItemSprite_arrow-of-slow-falling.png?cfd3c" /> Arrow of Slow Falling | 41 | 42 | N/A |
+| <img width="16" height="16" alt="Arrow of Wind Charging" src="https://minecraft.wiki/images/ItemSprite_arrow-of-wind-charging.png?7d99f" /> Arrow of Wind Charging | 44 | N/A | N/A |
+| <img width="16" height="16" alt="Arrow of Weaving" src="https://minecraft.wiki/images/ItemSprite_arrow-of-weaving.png?c24ec" /> Arrow of Weaving | 45 | N/A | N/A |
+| <img width="16" height="16" alt="Arrow of Oozing" src="https://minecraft.wiki/images/ItemSprite_arrow-of-oozing.png?c24ec" /> Arrow of Oozing | 46 | N/A | N/A |
+| <img width="16" height="16" alt="Arrow of Infestation" src="https://minecraft.wiki/images/ItemSprite_arrow-of-infestation.png?c24ec" /> Arrow of Infestation | 47 | N/A | N/A |
+| <img width="16" height="16" alt="Arrow of Freezing" src="https://minecraft.wiki/images/ItemSprite_arrow-of-freezing.png?5f229" /> Arrow of Freezing | 48 | 49 | N/A |
 
 
 ## Enchantments
+| Id | Enchantments | Max Level | 
+|--- |---|---|
 
 <table>
 <tr>
