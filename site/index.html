@@ -6,22 +6,28 @@
   <meta name="description" content="A community-maintained wiki for Minecraft Bedrock information.">
   <title>Bedrock Little Facts</title>
   <script>
-    const wikiThemes = ['light', 'grey', 'dark'];
+    const wikiThemes = ['grey', 'custom'];
     const savedWikiTheme = window.localStorage.getItem('wiki-theme');
-    document.documentElement.dataset.wikiTheme = wikiThemes.includes(savedWikiTheme) ? savedWikiTheme : 'light';
+    const savedWikiColor = window.localStorage.getItem('wiki-custom-color');
+    document.documentElement.dataset.wikiTheme = wikiThemes.includes(savedWikiTheme) ? savedWikiTheme : 'grey';
+    if (document.documentElement.dataset.wikiTheme === 'custom' && savedWikiColor && /^#[0-9a-f]{6}$/i.test(savedWikiColor)) {
+      document.documentElement.style.setProperty('--wiki-background', savedWikiColor);
+    }
   </script>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4.13.1/lib/themes/vue.css">
   <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
+  <button id="wiki-menu-toggle" class="wiki-sidebar-toggle" type="button" aria-label="Toggle sidebar" aria-controls="app" aria-expanded="true"></button>
   <div class="wiki-controls" aria-label="Wiki controls">
-    <button id="wiki-menu-toggle" type="button" aria-controls="app" aria-expanded="true">Menu</button>
     <label for="wiki-theme-select">Theme
       <select id="wiki-theme-select">
-        <option value="light">Light</option>
         <option value="grey">Grey</option>
-        <option value="dark">Dark grey</option>
+        <option value="custom">Choose colour</option>
       </select>
+    </label>
+    <label class="wiki-color-picker" for="wiki-color-select">Colour
+      <input id="wiki-color-select" type="color" value="#4d4d4d" aria-label="Choose background colour">
     </label>
   </div>
   <div id="app">Loading wiki...</div>
