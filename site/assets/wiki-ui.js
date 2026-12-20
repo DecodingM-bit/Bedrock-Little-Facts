@@ -1,16 +1,44 @@
 'use strict';
 
 const themeSelect = document.getElementById('wiki-theme-select');
+const colorSelect = document.getElementById('wiki-color-select');
 const menuToggle = document.getElementById('wiki-menu-toggle');
 const root = document.documentElement;
-const themeOptions = ['light', 'grey', 'dark'];
+const themeOptions = ['grey', 'custom'];
 const mobileMenu = window.matchMedia('(max-width: 768px)');
 
 function applyTheme(theme) {
-  const selectedTheme = themeOptions.includes(theme) ? theme : 'light';
+  const selectedTheme = themeOptions.includes(theme) ? theme : 'grey';
   root.dataset.wikiTheme = selectedTheme;
   themeSelect.value = selectedTheme;
+  const savedColor = window.localStorage.getItem('wiki-custom-color');
+  colorSelect.value = savedColor && /^#[0-9a-f]{6}$/i.test(savedColor) ? savedColor : '#4d4d4d';
   window.localStorage.setItem('wiki-theme', selectedTheme);
+  if (selectedTheme === 'custom') {
+    applyCustomColor(colorSelect.value);
+  } else {
+    root.style.removeProperty('--wiki-background');
+    root.style.removeProperty('--wiki-text');
+    root.style.removeProperty('--wiki-muted');
+    root.style.removeProperty('--theme-color');
+  }
+}
+
+function applyCustomColor(color) {
+  if (!/^#[0-9a-f]{6}$/i.test(color)) return;
+  if (root.dataset.wikiTheme === 'custom') {
+    root.style.setProperty('--wiki-background', color);
+    const channels = color.slice(1).match(/.{2}/g).map((channel) => parseInt(channel, 16) / 255);
+    const luminance = channels
+      .map((channel) => (channel <= 0.03928 ? channel / 12.92 : ((channel + 0.055) / 1.055) ** 2.4))
+      .reduce((sum, channel, index) => sum + channel * [0.2126, 0.7152, 0.0722][index], 0);
+    const foreground = luminance > 0.45 ? '#202b25' : '#fff';
+    const muted = luminance > 0.45 ? '#39483e' : '#f0f0f0';
+    root.style.setProperty('--wiki-text', foreground);
+    root.style.setProperty('--wiki-muted', muted);
+    root.style.setProperty('--theme-color', foreground);
+  }
+  window.localStorage.setItem('wiki-custom-color', color);
 }
 
 function syncMenuState() {
@@ -56,6 +84,7 @@ function enhanceSidebar() {
 }
 
 themeSelect.addEventListener('change', () => applyTheme(themeSelect.value));
+colorSelect.addEventListener('input', () => applyCustomColor(colorSelect.value));
 menuToggle.addEventListener('click', () => {
   if (mobileMenu.matches) {
     root.classList.toggle('wiki-sidebar-open');
